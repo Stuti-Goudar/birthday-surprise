@@ -1,5 +1,5 @@
 // === CUSTOMIZE THESE DETAILS ===
-const FRIEND_NAME = "Rahul";
+const FRIEND_NAME = "Dear";
 const FAKE_AGE = 99;
 // ===============================
 
